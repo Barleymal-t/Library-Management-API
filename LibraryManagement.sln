@@ -1,0 +1,47 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "APIs", "APIs", "{CB5FC5BF-2A07-4849-961A-C4D50FA9D81F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Services", "Services", "{CC1DD33F-28A2-4401-BCE7-A9DC471F1359}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "library_management_api", "APIs\library_management_api\library_management_api.csproj", "{E12D12A0-9618-4C3F-AEA1-3FCB0C43FE6A}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Libs", "Libs", "{506B8E3B-5208-46F7-AECC-EB5D613BE297}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SharedLibs", "Services\Libs\SharedLibs\SharedLibs.csproj", "{FCAEA640-ADAE-4D24-9DBA-57D82C23892C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LibraryService", "Services\LibraryService\LibraryService.csproj", "{815AC08A-915F-4750-8ECC-4E2F15ABCCB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AuthenticationService", "Services\AuthenticationService\AuthenticationService.csproj", "{2EE824CC-BC6D-4C68-BAC9-77CEAEE1F7E1}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E12D12A0-9618-4C3F-AEA1-3FCB0C43FE6A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E12D12A0-9618-4C3F-AEA1-3FCB0C43FE6A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E12D12A0-9618-4C3F-AEA1-3FCB0C43FE6A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E12D12A0-9618-4C3F-AEA1-3FCB0C43FE6A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FCAEA640-ADAE-4D24-9DBA-57D82C23892C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FCAEA640-ADAE-4D24-9DBA-57D82C23892C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FCAEA640-ADAE-4D24-9DBA-57D82C23892C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FCAEA640-ADAE-4D24-9DBA-57D82C23892C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{815AC08A-915F-4750-8ECC-4E2F15ABCCB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{815AC08A-915F-4750-8ECC-4E2F15ABCCB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{815AC08A-915F-4750-8ECC-4E2F15ABCCB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{815AC08A-915F-4750-8ECC-4E2F15ABCCB8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2EE824CC-BC6D-4C68-BAC9-77CEAEE1F7E1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2EE824CC-BC6D-4C68-BAC9-77CEAEE1F7E1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2EE824CC-BC6D-4C68-BAC9-77CEAEE1F7E1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2EE824CC-BC6D-4C68-BAC9-77CEAEE1F7E1}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E12D12A0-9618-4C3F-AEA1-3FCB0C43FE6A} = {CB5FC5BF-2A07-4849-961A-C4D50FA9D81F}
+		{506B8E3B-5208-46F7-AECC-EB5D613BE297} = {CC1DD33F-28A2-4401-BCE7-A9DC471F1359}
+		{FCAEA640-ADAE-4D24-9DBA-57D82C23892C} = {506B8E3B-5208-46F7-AECC-EB5D613BE297}
+		{815AC08A-915F-4750-8ECC-4E2F15ABCCB8} = {CC1DD33F-28A2-4401-BCE7-A9DC471F1359}
+		{2EE824CC-BC6D-4C68-BAC9-77CEAEE1F7E1} = {CC1DD33F-28A2-4401-BCE7-A9DC471F1359}
+	EndGlobalSection
+EndGlobal
